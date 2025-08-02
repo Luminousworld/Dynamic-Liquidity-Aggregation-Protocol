@@ -174,7 +174,6 @@
     )
 )
 ;; Trading Functions
-
 (define-public (swap-exact-tokens-for-tokens 
     (amount-in uint) 
     (min-amount-out uint) 
@@ -248,7 +247,6 @@
         (ok final-amount-out)
     )
 )
-
 ;; Route Management Functions
 
 (define-public (create-route (pools-list (list 5 uint)) (tokens-list (list 6 principal)) (gas-estimate uint))
