@@ -248,7 +248,6 @@
     )
 )
 ;; Route Management Functions
-
 (define-public (create-route (pools-list (list 5 uint)) (tokens-list (list 6 principal)) (gas-estimate uint))
     (let 
         (
@@ -273,9 +272,7 @@
 (define-public (find-best-route (token-in principal) (token-out principal) (amount-in uint))
     (ok u1) ;; Simplified - would implement route optimization algorithm
 )
-
 ;; Liquidity Provider Management
-
 (define-public (register-liquidity-provider (pool-id uint) (provider principal) (weight uint))
     (begin
         (asserts! (is-eq tx-sender contract-owner) err-owner-only)
