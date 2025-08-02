@@ -59,7 +59,6 @@
 (define-data-var pool-counter uint u0)
 (define-data-var route-counter uint u0)
 ;; Pool Management Functions
-
 (define-public (create-pool (token-x principal) (token-y principal) (initial-x uint) (initial-y uint) (fee-rate uint))
             (let 
         (
@@ -174,7 +173,6 @@
         (ok { amount-x: amount-x, amount-y: amount-y })
     )
 )
-
 ;; Trading Functions
 
 (define-public (swap-exact-tokens-for-tokens 
