@@ -283,9 +283,7 @@
         (ok true)
     )
 )
-
 ;; Price Oracle Functions
-
 (define-read-only (get-pool-price (pool-id uint))
     (let 
         (
